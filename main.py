@@ -9,4 +9,4 @@ choose = input("Введите свой выбор: ")
 
 if choose == "1":
     os.makedirs("Новая_папка", exist_ok=True)
-    
+# elif choose == "2":  
