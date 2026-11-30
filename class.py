@@ -7,9 +7,17 @@ print(text_length, text_words, text_lines_req)
 slicer_a = 0
 slicer_b = 100
 
+<<<<<<< HEAD
 def output():
     for i in range(text_lines_req):
         s = str(i) + ". " + text[slicer_a:slicer_b].strip()
         slicer_a += 100
         slicer_b += 100
         print(s)
+=======
+for i in range(text_lines_req):
+    s = str(i) + ". " + text[slicer_a:slicer_b].strip()
+    slicer_a += 100
+    slicer_b += 100
+    print(s)
+>>>>>>> 2730b633028eeaa06e8cbeb848dc4d01e0cac2f5
